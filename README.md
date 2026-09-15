@@ -50,6 +50,7 @@ A *production-grade starter kit* for LLM observability, agent monitoring, and ev
 - [Braintrust](https://www.braintrust.dev) - Evals + experiments + collaboration
 
 #### Evaluation Frameworks
+- [BenchClaw](https://benchclaw.vercel.app/) - Multi-dimension LLM observability and benchmark framework (10 dimensions). Uncertainty quantification, P2P verification, live dashboard. [GitHub](https://github.com/Agnuxo1/OpenCLAW-P2P) ⭐ 40
 - [DeepEval](https://github.com/confident-ai/deepeval) - 50+ metrics (hallucination, bias, faithfulness)
 - [Ragas](https://github.com/explodinggradients/ragas) - RAG evaluation metrics
 - [TruLens](https://www.trulens.org/) - Feedback functions & explainability
