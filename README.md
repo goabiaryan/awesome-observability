@@ -78,6 +78,8 @@ A *production-grade starter kit* for LLM observability, agent monitoring, and ev
 
 ---
 
+- [**OpenClaw Monitor**](https://github.com/flik2002/openclaw-monitor) — Free, open-source monitoring dashboard for OpenClaw AI agents. Real-time token usage tracking, session monitoring, and 7-day trend charts with ECharts. Self-hosted (Vue 3 + Node.js), multi-model support.
+
 ## Project Structure
 
 ```
