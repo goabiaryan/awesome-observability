@@ -33,6 +33,9 @@ A *production-grade starter kit* for LLM observability, agent monitoring, and ev
 - [LlamaIndex](https://www.llamaindex.ai/) - RAG + agent pipelines
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Lightweight agent framework
 
+#### Transcript-Based Monitoring
+- [Agentrace](https://github.com/AgentPostmortem/Agentrace) - Observability for Claude Code subagents: reads transcripts and flags untrustworthy results
+
 ### OTLP Backends (Trace Storage & Visualization)
 
 - [SigNoz](https://github.com/SigNoz/signoz) - Open-source OTLP backend (self-hosted)
