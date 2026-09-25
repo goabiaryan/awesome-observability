@@ -43,11 +43,12 @@ A *production-grade starter kit* for LLM observability, agent monitoring, and ev
 ### Traditional Observability (Complementary)
 
 #### Tracing & Observability
-- [Langfuse](https://langfuse.com) - Prompt management + evals + sessions
-- [Tuning Engines](https://www.tuningengines.com/) - AI control and evidence plane for governed model, MCP, skill, workflow, policy, approval, state-reference, and outcome traces with cost analytics.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Evaluation + drift detection
-- [Helicone](https://helicone.ai) - Cost proxy for OpenAI/Anthropic
 - [Braintrust](https://www.braintrust.dev) - Evals + experiments + collaboration
+- [Helicone](https://helicone.ai) - Cost proxy for OpenAI/Anthropic
+- [Langfuse](https://langfuse.com) - Prompt management + evals + sessions
+- [Noveum](https://noveum.ai) - Commercial tracing and evaluation platform for LLM calls and agent workflows, with trace-based datasets and quality, latency, and cost comparisons; [Python SDK](https://github.com/Noveum/noveum-trace) (Apache-2.0).
+- [Tuning Engines](https://www.tuningengines.com/) - AI control and evidence plane for governed model, MCP, skill, workflow, policy, approval, state-reference, and outcome traces with cost analytics.
 
 #### Evaluation Frameworks
 - [DeepEval](https://github.com/confident-ai/deepeval) - 50+ metrics (hallucination, bias, faithfulness)
