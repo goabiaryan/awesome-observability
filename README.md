@@ -48,6 +48,7 @@ A *production-grade starter kit* for LLM observability, agent monitoring, and ev
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Evaluation + drift detection
 - [Helicone](https://helicone.ai) - Cost proxy for OpenAI/Anthropic
 - [Braintrust](https://www.braintrust.dev) - Evals + experiments + collaboration
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Apache-2.0 client for a hosted API that measures existing prompt-response pairs and can return signed evidence. Measurement requires a NeoMundi API key.
 
 #### Evaluation Frameworks
 - [DeepEval](https://github.com/confident-ai/deepeval) - 50+ metrics (hallucination, bias, faithfulness)
